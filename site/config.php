@@ -10,7 +10,7 @@ if (is_file(__DIR__ . '/config.local.php')) require __DIR__ . '/config.local.php
 $defaults = [
     'SITE_NAME'        => 'Sapphire Coast Now',
     'SITE_TAGLINE'     => 'What\'s new to eat, drink and do on the Sapphire Coast, from Bermagui to Eden',
-    'SITE_URL'         => '',                          // your address once it's live, no trailing slash
+    'SITE_URL'         => 'https://sapphirecoast.com',  // no trailing slash
     'CONTACT_EMAIL'    => 'contact@gotoplus.com',
     'FACEBOOK_URL'     => '',
     'DATA_FILE'        => __DIR__ . '/data/places.json',

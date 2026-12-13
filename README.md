@@ -14,18 +14,26 @@ Same engine as Subic Now (gtp-dev2025/subic-now-data): PHP, no database, one JSO
 
 ## Deploying
 
-The site isn't hosted anywhere yet. When you pick a server, use **A** if it sits behind Tailscale, a home network or anywhere GitHub can't reach; use **B** for ordinary public hosting.
+Live address: **https://sapphirecoast.com**, on the same Apache server as subic.com/guide, folder `/var/www/goto/sapphirecoast`. The server pulls from GitHub (GitHub can't reach it over Tailscale).
 
-### A. Server pulls from GitHub (no passwords stored anywhere)
+### A. Server pulls from GitHub (what we use)
 
 On the server, as root, once:
 
 ```sh
 git clone https://github.com/gtp-dev2025/sapphire-coast /opt/sapphire-coast
-WEBROOT=/var/www/sapphire-coast sh /opt/sapphire-coast/deploy/pull-deploy.sh --install
+WEBROOT=/var/www/goto/sapphirecoast sh /opt/sapphire-coast/deploy/pull-deploy.sh --install
+cp /opt/sapphire-coast/deploy/apache-sapphirecoast.com.conf /etc/apache2/sites-available/sapphirecoast.com.conf
+a2ensite sapphirecoast.com && apachectl configtest && systemctl reload apache2
 ```
 
-Change `WEBROOT` to the folder your web server serves for this site. That copies the site in now and adds a cron job (`/etc/cron.d/sapphire-coast-now`) that checks GitHub every 5 minutes. Log: `/var/log/sapphire-coast-now-deploy.log`. Needs git, tar and PHP. Set `WEBUSER=...` if the web server doesn't run as www-data/apache/nginx.
+Then in GoDaddy DNS, point `sapphirecoast.com` and `www` (A records) at the server's public IP (the same one subic.com uses), and once it resolves, add HTTPS:
+
+```sh
+certbot --apache -d sapphirecoast.com -d www.sapphirecoast.com
+```
+
+The cron job (`/etc/cron.d/sapphire-coast-now`) checks GitHub every 5 minutes. Log: `/var/log/sapphire-coast-now-deploy.log`.
 
 ### B. GitHub pushes to the server by FTP/SFTP
 
@@ -41,10 +49,6 @@ dir: public_html/site
 ```
 
 Only the first three lines are needed. `protocol` defaults to `ftps`; `dir` is the folder to upload into if the login doesn't land in the site folder. `name=value` and `FTP_SERVER:` style lines work too. The three separate secrets `FTP_SERVER`, `FTP_USERNAME` and `FTP_PASSWORD` still work if you prefer them. Without a login the workflow skips the upload and says what's missing. Uploads never delete anything on the server.
-
-## Once it has an address
-
-Set `SITE_URL` in `site/config.php` (no trailing slash). That switches on the canonical links and the Facebook share card.
 
 ## Server-only settings
 
