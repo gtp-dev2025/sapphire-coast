@@ -1,0 +1,645 @@
+{
+  "meta": {
+    "data_version": "v1.0",
+    "updated": "2026-12-14",
+    "next_update": "2027-01-01",
+    "region": "Sapphire Coast, NSW",
+    "areas": [
+      "Bermagui",
+      "Cobargo",
+      "Tathra",
+      "Bega",
+      "Bemboka",
+      "Merimbula",
+      "Pambula",
+      "Eden"
+    ],
+    "currency_symbol": "$",
+    "notes": "One file drives the whole site. Monthly updates replace this file only."
+  },
+  "changes": [
+    {
+      "date": "2026-12-14",
+      "version": "v1.0",
+      "summary": "Launch edition. New: The Eddy (Merimbula), Onya (Bermagui), Metro (Merimbula), Goodenia Dumplings (Eden), Cibo Cafe (Bega), the reopened Bemboka Hotel and the upgraded Light to Light Walk. Events through to the EAT Festival on 7 March 2027.",
+      "added": [
+        "the-eddy-merimbula",
+        "onya-bermagui",
+        "metro-merimbula",
+        "goodenia-dumplings-eden",
+        "cibo-cafe-bega",
+        "bemboka-hotel",
+        "light-to-light-walk",
+        "nethercote-market-jan-2027",
+        "cobargo-show-2027",
+        "cobargo-folk-festival-2027",
+        "sculpture-bermagui-2027",
+        "eat-festival-2027"
+      ],
+      "updated": [],
+      "removed": []
+    }
+  ],
+  "places": [
+    {
+      "id": "the-eddy-merimbula",
+      "name": "The Eddy",
+      "kind": "eat",
+      "type": "Cafe",
+      "area": "Merimbula",
+      "address": "Shop 15, 20 Market Street, Merimbula",
+      "hours": "",
+      "blurb": "The newest cafe from the Toast team, open since mid-2026. ONA coffee, big-flavoured all-day breakfast, a leafy dog-friendly courtyard and a kids' corner.",
+      "tags": [
+        "coffee",
+        "brunch",
+        "dog friendly",
+        "kids"
+      ],
+      "opened": "2026-07",
+      "added": "2026-12-14",
+      "is_new": true,
+      "image": "",
+      "source": "https://www.visitnsw.com/destinations/south-coast/merimbula-and-sapphire-coast/merimbula/food-and-drink/the-eddy-merimbula-cafe-toast",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "onya-bermagui",
+      "name": "Onya",
+      "kind": "eat",
+      "type": "Restaurant",
+      "area": "Bermagui",
+      "address": "Fishermans Wharf, Bermagui",
+      "hours": "",
+      "blurb": "The Mimosa Wines team's new restaurant, in the old Il Passaggio space at the wharf. Classic Asian dishes cooked with local seafood and produce, and a menu that doesn't stick to one cuisine.",
+      "tags": [
+        "asian",
+        "seafood",
+        "dinner"
+      ],
+      "opened": "2025-11",
+      "added": "2026-12-14",
+      "is_new": true,
+      "image": "",
+      "source": "https://region.com.au/asian-classics-with-a-coastal-twist-come-to-bermagui-at-onya/922551/",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "metro-merimbula",
+      "name": "Metro",
+      "kind": "eat",
+      "type": "Restaurant & bar",
+      "area": "Merimbula",
+      "address": "Beach Street, Merimbula",
+      "hours": "",
+      "blurb": "Mother-and-son run Mediterranean spot in the old Santa Fe site, looking over the estuary. Oysters come from the lease out the window, the gelato is made with Tilba milk, and the beer and gin are local.",
+      "tags": [
+        "mediterranean",
+        "oysters",
+        "gelato",
+        "water views"
+      ],
+      "opened": "2025-12",
+      "added": "2026-12-14",
+      "is_new": true,
+      "image": "",
+      "source": "https://region.com.au/metro-merimbula-means-good-gelato-good-food-and-good-times/931534/",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "goodenia-dumplings-eden",
+      "name": "Goodenia Dumplings",
+      "kind": "eat",
+      "type": "Restaurant",
+      "area": "Eden",
+      "address": "195 Imlay Street, Eden",
+      "hours": "",
+      "blurb": "Eden outpost of Merimbula's Goodenia. Dumplings, soy scallion noodles and a good wine list, with tables out in the side laneway. Busy on Saturday nights.",
+      "tags": [
+        "dumplings",
+        "licensed",
+        "dinner"
+      ],
+      "opened": "",
+      "added": "2026-12-14",
+      "is_new": true,
+      "image": "",
+      "source": "https://www.opentable.com.au/r/goodenia-dumplings-eden",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "cibo-cafe-bega",
+      "name": "Cibo Cafe",
+      "kind": "eat",
+      "type": "Cafe",
+      "area": "Bega",
+      "address": "Shop 6, Bega Village Shopping Centre, 106 Auckland Street, Bega",
+      "hours": "7am to 4pm weekdays, 8.30am to 12.30pm weekends",
+      "blurb": "New cafe at Bega Village serving Grinders coffee and an easy all-day menu. Handy for a proper coffee in the middle of the weekly shop.",
+      "tags": [
+        "coffee",
+        "breakfast",
+        "lunch"
+      ],
+      "opened": "",
+      "added": "2026-12-14",
+      "is_new": true,
+      "image": "",
+      "source": "https://www.begavalley.nsw.gov.au/Our-Community/Bega-Valley-Local-Directory/CIBO-Cafe",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "bemboka-hotel",
+      "name": "Bemboka Hotel",
+      "kind": "eat",
+      "type": "Pub",
+      "area": "Bemboka",
+      "address": "Bemboka",
+      "hours": "",
+      "blurb": "The town pub, back open after locals Karen and Rowan Alcock bought it. Sit-down meals and takeaway, about half an hour inland from Bega on the road to the Monaro.",
+      "tags": [
+        "pub",
+        "meals",
+        "country"
+      ],
+      "opened": "Reopened late 2025",
+      "added": "2026-12-14",
+      "is_new": true,
+      "image": "",
+      "source": "https://region.com.au/longtime-locals-reopen-bemboka-pub/923590/",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "tidal-merimbula",
+      "name": "Tidal Restaurant & Wine Bar",
+      "kind": "eat",
+      "type": "Restaurant",
+      "area": "Merimbula",
+      "address": "23 Beach Street, Merimbula",
+      "hours": "",
+      "blurb": "Local, ethically sourced seafood a few steps from Merimbula Lake. Won national bronze for seafood at the 2025 Restaurant & Catering awards. Share plates or a feed-me menu.",
+      "tags": [
+        "seafood",
+        "fine dining",
+        "wine"
+      ],
+      "opened": "",
+      "added": "2026-12-14",
+      "is_new": false,
+      "image": "",
+      "source": "https://www.agfg.com.au/whatson/south-coast-nsw/merimbula",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "umi-ko-izakaya",
+      "name": "Umi-Ko Izakaya",
+      "kind": "eat",
+      "type": "Japanese",
+      "area": "Merimbula",
+      "address": "56 Market Street, Merimbula",
+      "hours": "Dinner Tuesday to Saturday from 5pm",
+      "blurb": "Japanese izakaya from chef Kaoru Ito and the Bar Monti team. Small plates of local seafood, black garlic ramen, sake and yuzu cocktails. Book ahead.",
+      "tags": [
+        "japanese",
+        "ramen",
+        "sake"
+      ],
+      "opened": "",
+      "added": "2026-12-14",
+      "is_new": false,
+      "image": "",
+      "source": "https://region.com.au/make-time-for-umi-ko-izakayas-black-garlic-ramen/978466/",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "elsewhere-bermagui",
+      "name": "Elsewhere",
+      "kind": "eat",
+      "type": "Bar & restaurant",
+      "area": "Bermagui",
+      "address": "Lamont Street, Bermagui",
+      "hours": "",
+      "blurb": "Small bar-restaurant with Italian roots and butcher-trained cooking: slow braises, barbecue, bone marrow with chimichurri and focaccia, and a serious cocktail list.",
+      "tags": [
+        "cocktails",
+        "italian",
+        "dinner"
+      ],
+      "opened": "",
+      "added": "2026-12-14",
+      "is_new": false,
+      "image": "",
+      "source": "https://www.agfg.com.au/article/look-whats-new-elsewhere-bermagui-italian-roots-coastal-craft-and-musttry-cocktails",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "mimosa-wines",
+      "name": "Mimosa Wines Restaurant",
+      "kind": "eat",
+      "type": "Restaurant",
+      "area": "Bermagui",
+      "address": "Mimosa Wines, near Bermagui",
+      "hours": "",
+      "blurb": "Hatted restaurant built high over the vines in the coastal forest between Bermagui and Mimosa Rocks. Long lunches with a view. Book well ahead in summer.",
+      "tags": [
+        "winery",
+        "long lunch",
+        "fine dining"
+      ],
+      "opened": "",
+      "added": "2026-12-14",
+      "is_new": false,
+      "image": "",
+      "source": "https://sapphirecoast.com.au/fine-dining-on-the-sapphire-coast",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "drift-tathra",
+      "name": "Drift Tathra",
+      "kind": "eat",
+      "type": "Restaurant & bar",
+      "area": "Tathra",
+      "address": "61 Andy Poole Drive, Tathra",
+      "hours": "",
+      "blurb": "Restaurant and cocktail bar a short walk from Tathra Beach, with a bakery cafe doing wood-fired pizza in the same building.",
+      "tags": [
+        "dinner",
+        "cocktails",
+        "pizza"
+      ],
+      "opened": "",
+      "added": "2026-12-14",
+      "is_new": false,
+      "image": "",
+      "source": "https://www.visitnsw.com/node/573805",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "wharf-local-tathra",
+      "name": "The Wharf Local",
+      "kind": "eat",
+      "type": "Cafe",
+      "area": "Tathra",
+      "address": "1 Wharf Road, Tathra",
+      "hours": "",
+      "blurb": "Sisters Emma and Poppy Benton's cafe in the old cargo shed on Tathra's 1860s wharf, renovated and reopened in 2024. Watch for whales from the windows.",
+      "tags": [
+        "coffee",
+        "views",
+        "history"
+      ],
+      "opened": "",
+      "added": "2026-12-14",
+      "is_new": false,
+      "image": "",
+      "source": "https://region.com.au/step-back-in-time-at-this-iconic-tathra-eatery/977800/",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "sunnys-kiosk",
+      "name": "Sunny's Kiosk",
+      "kind": "eat",
+      "type": "Cafe",
+      "area": "Merimbula",
+      "address": "Back Lake, Merimbula",
+      "hours": "",
+      "blurb": "Coffee and breakfast right on the water's edge of Back Lake. Walk in along the boardwalk or drive round.",
+      "tags": [
+        "coffee",
+        "breakfast",
+        "water views"
+      ],
+      "opened": "",
+      "added": "2026-12-14",
+      "is_new": false,
+      "image": "",
+      "source": "https://www.broadsheet.com.au/sydney/food-and-drink/article/south-coast-dreaming-hot-batch-new-venues-try-merimbula-summer",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "cafe-pambula-toast",
+      "name": "Cafe Pambula by Toast",
+      "kind": "eat",
+      "type": "Cafe",
+      "area": "Pambula",
+      "address": "Quondola Street, Pambula (beside the post office)",
+      "hours": "",
+      "blurb": "The original Toast, now renamed Cafe Pambula. Same team, ONA coffee, seasonal food made in-house and a dog-friendly courtyard under the old tin roof.",
+      "tags": [
+        "coffee",
+        "brunch",
+        "dog friendly"
+      ],
+      "opened": "",
+      "added": "2026-12-14",
+      "is_new": false,
+      "image": "",
+      "source": "https://www.visitnsw.com/destinations/south-coast/merimbula-and-sapphire-coast/pambula/food-and-drink/cafe-pambula-toast",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "eden-ground-toast",
+      "name": "Eden Ground Cafe by Toast",
+      "kind": "eat",
+      "type": "Cafe",
+      "area": "Eden",
+      "address": "134 Imlay Street, Eden",
+      "hours": "",
+      "blurb": "The Toast team's Eden cafe, now called Eden Ground. ONA coffee and simple seasonal food a stone's throw from the water. Good first stop before the mountain bike trails.",
+      "tags": [
+        "coffee",
+        "breakfast",
+        "dog friendly"
+      ],
+      "opened": "",
+      "added": "2026-12-14",
+      "is_new": false,
+      "image": "",
+      "source": "https://www.sapphirecoast.com.au/food-and-drink/eden-ground-cafe-by-toast",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "fig-cafe-eden",
+      "name": "Fig Cafe & Bar",
+      "kind": "eat",
+      "type": "Cafe & bar",
+      "area": "Eden",
+      "address": "Unit 1, 126-128 Imlay Street, Eden",
+      "hours": "",
+      "blurb": "All-day spot on Eden's main street, from cooked breakfasts through to dinner and drinks.",
+      "tags": [
+        "breakfast",
+        "dinner",
+        "bar"
+      ],
+      "opened": "",
+      "added": "2026-12-14",
+      "is_new": false,
+      "image": "",
+      "source": "https://www.localsearch.com.au/find/cafes/coolangubra-nsw",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "osteria-da-franco",
+      "name": "Osteria Da Franco",
+      "kind": "eat",
+      "type": "Italian",
+      "area": "Bega",
+      "address": "149 Auckland Street, Bega",
+      "hours": "",
+      "blurb": "Franco's Italian place in the middle of Bega: croissants and coffee in the morning, pizza later, and some of the best gelato in the valley. Now with a bigger family dining room.",
+      "tags": [
+        "italian",
+        "pizza",
+        "gelato"
+      ],
+      "opened": "",
+      "added": "2026-12-14",
+      "is_new": false,
+      "image": "",
+      "source": "https://www.visitnsw.com/destinations/south-coast/merimbula-and-sapphire-coast/bega/food-and-drink/osteria-da-franco",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "boneless-bermagui",
+      "name": "Boneless Vegetarian Cafe",
+      "kind": "eat",
+      "type": "Cafe",
+      "area": "Bermagui",
+      "address": "Bermagui",
+      "hours": "",
+      "blurb": "Small vegetarian cafe with hearty plant-based food and coffee roasted on site by its sister business, Happy Brewing.",
+      "tags": [
+        "vegetarian",
+        "coffee"
+      ],
+      "opened": "",
+      "added": "2026-12-14",
+      "is_new": false,
+      "image": "",
+      "source": "https://www.visitnsw.com/my/destinations/south-coast/merimbula-and-sapphire-coast/bermagui/food-and-drink/boneless-vegetarian-cafe",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "light-to-light-walk",
+      "name": "Light to Light Walk",
+      "kind": "visit",
+      "type": "Coastal walk",
+      "area": "Eden",
+      "address": "Beowa National Park, south of Eden",
+      "hours": "",
+      "blurb": "32km along red rock cliffs from Boyds Tower to Green Cape Lighthouse, upgraded and reopened in 2025 with new walk-in camps at Mowarry and Hegartys. Book camping through NSW National Parks. The Green Cape cottages are closed through 2026; the car park and lookout stay open.",
+      "tags": [
+        "walk",
+        "camping",
+        "whales",
+        "national park"
+      ],
+      "opened": "",
+      "added": "2026-12-14",
+      "is_new": true,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Green_Cape_Lighthouse_%282026.08%29.jpg/1280px-Green_Cape_Lighthouse_%282026.08%29.jpg",
+      "source": "https://www.nationalparks.nsw.gov.au/things-to-do/itineraries/itinerary-light-to-light-walk",
+      "last_checked": "2026-12-14",
+      "image_position": "center",
+      "image_credit": {
+        "author": "TNLHK",
+        "url": "https://commons.wikimedia.org/wiki/File:Green_Cape_Lighthouse_(2026.08).jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "id": "gravity-eden",
+      "name": "Gravity Eden Mountain Bike Park",
+      "kind": "visit",
+      "type": "Mountain biking",
+      "area": "Eden",
+      "address": "Nullica State Forest, Eden",
+      "hours": "",
+      "blurb": "58km of machine-built gravity trails from green to black, plus a pump track and jump park at the trailhead. Run by Eden Mountain Bike Club, which plans to grow it to 142km.",
+      "tags": [
+        "mtb",
+        "trails",
+        "pump track"
+      ],
+      "opened": "",
+      "added": "2026-12-14",
+      "is_new": false,
+      "image": "",
+      "source": "https://www.forestrycorporation.com.au/visit/mountain-biking-in-nsw-state-forests/nullica-state-forest-mtb-trails-gravity-eden",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "eden-killer-whale-museum",
+      "name": "Eden Killer Whale Museum",
+      "kind": "visit",
+      "type": "Museum",
+      "area": "Eden",
+      "address": "182 Imlay Street, Eden",
+      "hours": "9.15am to 3.45pm Monday to Saturday, 10.15am to 2.45pm Sunday",
+      "blurb": "Home of Old Tom, the orca who hunted whales alongside Eden's whalers, and the only complete orca skeleton on show in the southern hemisphere. A siren sounds when whales are spotted in Twofold Bay. Adults $15.",
+      "tags": [
+        "history",
+        "whales",
+        "rainy day"
+      ],
+      "opened": "",
+      "added": "2026-12-14",
+      "is_new": false,
+      "image": "",
+      "source": "https://killerwhalemuseum.com.au/",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "tathra-wharf",
+      "name": "Tathra Wharf",
+      "kind": "visit",
+      "type": "Historic wharf",
+      "area": "Tathra",
+      "address": "Wharf Road, Tathra",
+      "hours": "",
+      "blurb": "Long-legged timber wharf from the 1860s, renovated and reopened in 2024. Fish off the end, watch for whales and dolphins, then coffee at The Wharf Local.",
+      "tags": [
+        "history",
+        "fishing",
+        "views"
+      ],
+      "opened": "",
+      "added": "2026-12-14",
+      "is_new": false,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Old_Wharf_Tathra.NSW._%2821031327415%29.jpg/1280px-Old_Wharf_Tathra.NSW._%2821031327415%29.jpg",
+      "source": "https://region.com.au/step-back-in-time-at-this-iconic-tathra-eatery/977800/",
+      "last_checked": "2026-12-14",
+      "image_position": "center",
+      "image_credit": {
+        "author": "Bernard Spragg",
+        "url": "https://commons.wikimedia.org/wiki/File:Old_Wharf_Tathra.NSW._(21031327415).jpg",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      }
+    },
+    {
+      "id": "potoroo-palace",
+      "name": "Potoroo Palace",
+      "kind": "visit",
+      "type": "Wildlife park",
+      "area": "Merimbula",
+      "address": "2372 Princes Highway, Yellow Pinch",
+      "hours": "",
+      "blurb": "Native animal sanctuary 10 minutes north of Merimbula. Koalas, wombats, echidnas and long-nosed potoroos, roaming kangaroos and emus to hand-feed, and a walk-through aviary with gang-gangs.",
+      "tags": [
+        "kids",
+        "wildlife"
+      ],
+      "opened": "",
+      "added": "2026-12-14",
+      "is_new": false,
+      "image": "",
+      "source": "https://www.visitnsw.com/destinations/south-coast/merimbula-and-sapphire-coast/merimbula/attractions/potoroo-palace-native-animal-wildlife-park",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "bega-cheese-heritage-centre",
+      "name": "Bega Cheese Heritage Centre",
+      "kind": "visit",
+      "type": "Museum & cafe",
+      "area": "Bega",
+      "address": "11-13 Lagoon Street, Bega",
+      "hours": "",
+      "blurb": "Replica of the 1899 creamery next to the Bega Cheese factory. Free History of Dairy museum upstairs, cheese tastings, a cafe with a verandah over the river flats, and the Bega visitor centre.",
+      "tags": [
+        "history",
+        "food",
+        "free"
+      ],
+      "opened": "",
+      "added": "2026-12-14",
+      "is_new": false,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Bega_visitor_information_centre_-_panoramio.jpg/1280px-Bega_visitor_information_centre_-_panoramio.jpg",
+      "source": "https://heritagecentre.com.au/?p=6",
+      "last_checked": "2026-12-14",
+      "image_position": "center",
+      "image_credit": {
+        "author": "Maksym Kozlenko",
+        "url": "https://commons.wikimedia.org/wiki/File:Bega_visitor_information_centre_-_panoramio.jpg",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "id": "merimbula-boardwalk",
+      "name": "Merimbula Boardwalk",
+      "kind": "visit",
+      "type": "Walk",
+      "area": "Merimbula",
+      "address": "Back Lake, Merimbula",
+      "hours": "",
+      "blurb": "Flat boardwalk through the mangroves around Back Lake. Easy with a pram, good for birds, and it brings you out at Sunny's Kiosk for coffee.",
+      "tags": [
+        "walk",
+        "easy",
+        "birds"
+      ],
+      "opened": "",
+      "added": "2026-12-14",
+      "is_new": false,
+      "image": "",
+      "source": "https://www.broadsheet.com.au/sydney/food-and-drink/article/south-coast-dreaming-hot-batch-new-venues-try-merimbula-summer",
+      "last_checked": "2026-12-14"
+    }
+  ],
+  "events": [
+    {
+      "id": "nethercote-market-jan-2027",
+      "name": "Nethercote Produce Market",
+      "date": "2027-01-23",
+      "end_date": "",
+      "time": "",
+      "venue": "Nethercote",
+      "blurb": "Country produce market held only four times a year, on the fourth Saturday of January, April, July and October.",
+      "source": "https://www.visitnsw.com/destinations/south-coast/merimbula-and-sapphire-coast/events"
+    },
+    {
+      "id": "cobargo-show-2027",
+      "name": "Cobargo Show",
+      "date": "2027-02-12",
+      "end_date": "2027-02-14",
+      "time": "",
+      "venue": "Cobargo Showground",
+      "blurb": "Three days of country show: dairy and beef cattle, poultry, horse events, rodeo and campdraft, woodchop, the pavilion and the ride-on mower race.",
+      "source": "https://www.visitnsw.com/jp/destinations/south-coast/merimbula-and-sapphire-coast/cobargo/events/cobargo-ap-h-society-annual-show"
+    },
+    {
+      "id": "cobargo-folk-festival-2027",
+      "name": "Cobargo Folk Festival",
+      "date": "2027-02-26",
+      "end_date": "2027-02-28",
+      "time": "Friday 3pm to Sunday 5.30pm",
+      "venue": "Cobargo Showground, 77 Avernus Street",
+      "blurb": "Volunteer-run folk and roots festival, going since 1996. Three days of music, poetry and dance, a kids' program and a food village. Tickets through Humanitix. No pets.",
+      "source": "https://events.humanitix.com/cobargo-folk-festival-2027"
+    },
+    {
+      "id": "sculpture-bermagui-2027",
+      "name": "Sculpture Bermagui",
+      "date": "2027-03-06",
+      "end_date": "2027-03-14",
+      "time": "",
+      "venue": "Horseshoe Bay, Bermagui",
+      "blurb": "Outdoor sculpture exhibition above Horseshoe Bay with Gulaga in the background. Free.",
+      "source": "https://australiasguide.com/nsw/events/location/barragga-bay"
+    },
+    {
+      "id": "eat-festival-2027",
+      "name": "EAT Festival",
+      "date": "2027-03-07",
+      "end_date": "",
+      "time": "",
+      "venue": "The Fishpen, Merimbula Lake foreshore",
+      "blurb": "The Sapphire Coast's big food day: oysters straight off the leases, local chefs and producers, all on the lake. Free entry, with partner events across the region over the weekend.",
+      "source": "https://www.visitnsw.com/destinations/south-coast/merimbula-and-sapphire-coast/merimbula/events/eat-merimbula"
+    }
+  ],
+  "stays": []
+}
