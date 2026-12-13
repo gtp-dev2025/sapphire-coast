@@ -139,18 +139,18 @@ open(OUT + "-icon.svg", "w").write(svg(S, S, icon))
 print(round(W), round(H), round(W2), round(H2))
 
 
-def stacked(size=200, now_k=1.25, sun_k=0.95, pad=16, rough=True):
+def stacked(size=200, now_k=1.25, sun_k=0.95, pad=16, rough=True, track=-0.035):
     """Two lines: W1 on top (blue), 'Now' underneath (red, bigger), sun wrapping 'Now'."""
-    _, w1 = text_path(W1, 0, 0, size)
+    _, w1 = text_path(W1, 0, 0, size, track)
     n_size = size * now_k
-    _, wn = text_path("Now", 0, 0, n_size)
+    _, wn = text_path("Now", 0, 0, n_size, track)
     cap1 = CAP * size / UPM
     capn = CAP * n_size / UPM
     R = capn * sun_k
     y1 = 0.0
-    y2 = y1 + size * 0.2 + capn             # baseline of 'Now', tucked right under the top line
+    y2 = y1 + size * 0.04 + capn            # baseline of 'Now': its top overlaps the bottom of 'Coast'
     x_now = w1 - wn * 0.75                # 'Now' sits under the end of 'Coast'; the sun hangs off the right
-    cx = x_now + wn - R * 0.35
+    cx = x_now + wn - R * 0.6             # sun hugs the end of 'Now'
     cy = y2 - capn * 0.5 - R * 0.1
     top = min(y1 - cap1 - size * 0.05, cy - R * 1.8)
     left = 0.0
@@ -158,10 +158,10 @@ def stacked(size=200, now_k=1.25, sun_k=0.95, pad=16, rough=True):
     bottom = max(y2 + n_size * 0.12, cy + R * 1.85 * math.sin(math.radians(18)) + R * 0.14, y1 + size * 0.3)
     ox, oy = pad - left, pad - top
     W, H = right - left + 2 * pad, bottom - top + 2 * pad
-    d1, _ = text_path(W1, ox, oy + y1, size)
-    dn, _ = text_path("Now", ox + x_now, oy + y2, n_size)
+    d1, _ = text_path(W1, ox, oy + y1, size, track)
+    dn, _ = text_path("Now", ox + x_now, oy + y2, n_size, track)
     halo = lambda sz: f'stroke="#fff" stroke-width="{sz * 0.07:.1f}" stroke-linejoin="round" paint-order="stroke"'
-    fl = flecks(ox + x_now - size * 0.15, oy + y2 - capn * 1.15, size * 0.18)
+    fl = flecks(ox + x_now - size * 0.22, oy + y2 - capn * 0.85, size * 0.16)
     body = ((ROUGH.format(sc=f"{size * 0.025:.1f}") if rough else "")
             + f'<g{" filter=\"url(#brush)\"" if rough else ""}>'
             + sun(ox + cx, oy + cy, R, rays=(310, 345, 20)) + fl

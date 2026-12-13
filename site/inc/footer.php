@@ -2,7 +2,7 @@
   <footer class="site-foot">
     <div class="wrap site-foot__in">
       <div>
-        <p class="logo--foot"><img src="img/brand/sapphire-coast-now-logo.svg" alt="<?= e(SITE_NAME) ?>" width="316" height="80"></p>
+        <p class="logo--foot"><img src="img/brand/sapphire-coast-now-logo.svg" alt="<?= e(SITE_NAME) ?>" width="318" height="80"></p>
         <p><?= e(SITE_TAGLINE) ?>.</p>
       </div>
       <div>
