@@ -9,7 +9,7 @@ Same engine as Subic Now (gtp-dev2025/subic-now-data): PHP, no database, one JSO
 - `places.json`: all listings. Refreshed once a month.
 - `site/`: the PHP website (PHP 7.4+).
 - `deploy/pull-deploy.sh`: lets a server pull new versions from GitHub every 5 minutes.
-- `.github/workflows/deploy.yml`: alternative push deploy by FTP/FTPS/SFTP.
+- `.github/workflows/deploy.yml`: alternative push deploy by FTP/FTPS/SFTP (login in one secret, FTP_LOGIN).
 - `deploy/logo-build.py`: rebuilds the logo SVGs.
 
 ## Deploying
@@ -29,15 +29,18 @@ Change `WEBROOT` to the folder your web server serves for this site. That copies
 
 ### B. GitHub pushes to the server by FTP/SFTP
 
-Every push to `main` that touches `site/` or `places.json` uploads the changes. It needs three repository secrets (**Settings > Secrets and variables > Actions**):
+Every push to `main` that touches `site/` or `places.json` uploads the changes. Add **one** repository secret (**Settings > Secrets and variables > Actions > New repository secret**) named `FTP_LOGIN`, with one setting per line:
 
-| Secret | Value |
-|---|---|
-| `FTP_SERVER` | FTP host, e.g. `ftp.example.com.au` |
-| `FTP_USERNAME` | an FTP account whose home folder is the site's folder |
-| `FTP_PASSWORD` | that account's password |
+```
+server: ftp.example.com.au
+username: your-login
+password: your-password
+protocol: sftp
+port: 22
+dir: public_html/site
+```
 
-Optional repository variables: `FTP_PROTOCOL` (`sftp`, `ftp` or the default `ftps`), `FTP_PORT`, `FTP_SERVER_DIR`. Without the secrets the workflow skips the upload and says which ones are missing.
+Only the first three lines are needed. `protocol` defaults to `ftps`; `dir` is the folder to upload into if the login doesn't land in the site folder. `name=value` and `FTP_SERVER:` style lines work too. The three separate secrets `FTP_SERVER`, `FTP_USERNAME` and `FTP_PASSWORD` still work if you prefer them. Without a login the workflow skips the upload and says what's missing. Uploads never delete anything on the server.
 
 ## Once it has an address
 

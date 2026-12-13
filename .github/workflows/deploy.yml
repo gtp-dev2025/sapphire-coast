@@ -3,16 +3,22 @@ name: Deploy website
 # Uploads the site to the web server whenever the site code or the listings
 # file changes on main, including the monthly listings update.
 #
-# Repository secrets (Settings > Secrets and variables > Actions > Secrets):
-#   FTP_SERVER    host name, e.g. ftp.example.com.au
-#   FTP_USERNAME  login name
-#   FTP_PASSWORD  password
-# Repository variables (same page > Variables tab), all optional:
-#   FTP_PROTOCOL    ftps (default), ftp, or sftp
-#   FTP_PORT        only if your host uses a non-standard port (SFTP is often 22, 2222 or 21098)
-#   FTP_SERVER_DIR  folder to upload into, relative to where the login lands.
-#                   Default "./" suits an FTP account whose home IS the site folder.
-#                   For SFTP with your main cPanel login, set it, e.g. public_html/guide
+# EASIEST: one repository secret (Settings > Secrets and variables > Actions >
+# New repository secret) named FTP_LOGIN, with one setting per line:
+#
+#   server: ftp.example.com.au
+#   username: your-login
+#   password: your-password
+#   protocol: sftp            (optional: ftps is the default; ftp or sftp)
+#   port: 22                  (optional)
+#   dir: public_html/site     (optional: folder to upload into)
+#
+# "server=..." works too. Names are not case sensitive, and "FTP_SERVER:" is
+# read the same as "server:".
+#
+# Or, the older way: three secrets FTP_SERVER, FTP_USERNAME and FTP_PASSWORD,
+# with optional repository variables FTP_PROTOCOL, FTP_PORT and FTP_SERVER_DIR.
+# If FTP_LOGIN is set, it wins.
 on:
   push:
     branches: [main]
@@ -29,10 +35,6 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    env:
-      HAS_LOGIN: ${{ secrets.FTP_SERVER != '' && secrets.FTP_USERNAME != '' && secrets.FTP_PASSWORD != '' }}
-      PROTOCOL: ${{ vars.FTP_PROTOCOL || 'ftps' }}
-      SERVER_DIR: ${{ vars.FTP_SERVER_DIR || './' }}
     steps:
       - name: Get latest code
         uses: actions/checkout@v4
@@ -49,30 +51,33 @@ jobs:
           EOF
           cp places.json site/data/places.json
 
-      - name: Skip (login secrets not set yet)
-        if: env.HAS_LOGIN != 'true'
+      - name: Read login
+        id: login
         env:
-          S1: ${{ secrets.FTP_SERVER != '' }}
-          S2: ${{ secrets.FTP_USERNAME != '' }}
-          S3: ${{ secrets.FTP_PASSWORD != '' }}
-        run: |
-          missing=""
-          [ "$S1" = "true" ] || missing="$missing FTP_SERVER"
-          [ "$S2" = "true" ] || missing="$missing FTP_USERNAME"
-          [ "$S3" = "true" ] || missing="$missing FTP_PASSWORD"
-          echo "::warning::Nothing uploaded. Missing repository secret(s):$missing"
+          LOGIN: ${{ secrets.FTP_LOGIN }}
+          OLD_SERVER: ${{ secrets.FTP_SERVER }}
+          OLD_USER: ${{ secrets.FTP_USERNAME }}
+          OLD_PASS: ${{ secrets.FTP_PASSWORD }}
+          VAR_PROTOCOL: ${{ vars.FTP_PROTOCOL }}
+          VAR_PORT: ${{ vars.FTP_PORT }}
+          VAR_DIR: ${{ vars.FTP_SERVER_DIR }}
+        run: python3 .github/read_login.py
+
+      - name: Skip (login not set yet)
+        if: steps.login.outputs.ready != 'true'
+        run: echo "::warning::Nothing uploaded. ${{ steps.login.outputs.missing }}"
 
       - name: Upload to server (FTP / FTPS)
-        if: env.HAS_LOGIN == 'true' && env.PROTOCOL != 'sftp'
+        if: steps.login.outputs.ready == 'true' && env.DEPLOY_PROTOCOL != 'sftp'
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
-          server: ${{ secrets.FTP_SERVER }}
-          username: ${{ secrets.FTP_USERNAME }}
-          password: ${{ secrets.FTP_PASSWORD }}
-          protocol: ${{ env.PROTOCOL }}
-          port: ${{ vars.FTP_PORT || 21 }}
+          server: ${{ env.DEPLOY_HOST }}
+          username: ${{ env.DEPLOY_USER }}
+          password: ${{ env.DEPLOY_PASS }}
+          protocol: ${{ env.DEPLOY_PROTOCOL }}
+          port: ${{ env.DEPLOY_PORT }}
           local-dir: ./site/
-          server-dir: ${{ env.SERVER_DIR }}
+          server-dir: ${{ env.DEPLOY_DIR }}
           exclude: |
             **/.git*
             **/.git*/**
@@ -82,26 +87,21 @@ jobs:
             data/.last_pull
 
       - name: Upload to server (SFTP)
-        if: env.HAS_LOGIN == 'true' && env.PROTOCOL == 'sftp'
-        env:
-          HOST: ${{ secrets.FTP_SERVER }}
-          USER: ${{ secrets.FTP_USERNAME }}
-          LFTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
-          PORT: ${{ vars.FTP_PORT || 22 }}
+        if: steps.login.outputs.ready == 'true' && env.DEPLOY_PROTOCOL == 'sftp'
         run: |
           sudo apt-get install -y -qq lftp >/dev/null
           # Uploads new and changed files only. Never deletes anything on the server.
-          lftp --env-password -u "$USER" -p "$PORT" "sftp://$HOST" <<EOF
+          LFTP_PASSWORD="$DEPLOY_PASS" lftp --env-password -u "$DEPLOY_USER" -p "$DEPLOY_PORT" "sftp://$DEPLOY_HOST" <<EOF
           set sftp:auto-confirm yes
           set net:max-retries 2
           set net:timeout 30
-          mkdir -p -f "$SERVER_DIR"
+          mkdir -p -f "$DEPLOY_DIR"
           mirror --reverse --only-newer --no-perms --verbose=1 \
             --exclude-glob .git* \
             --exclude-glob config.local.php \
             --exclude-glob data/backup/places_* \
             --exclude-glob data/sync.log \
             --exclude-glob data/.last_pull \
-            ./site/ "$SERVER_DIR"
+            ./site/ "$DEPLOY_DIR"
           bye
           EOF
