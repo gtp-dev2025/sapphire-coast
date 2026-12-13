@@ -148,8 +148,8 @@ def stacked(size=200, now_k=1.25, sun_k=0.95, pad=16, rough=True):
     capn = CAP * n_size / UPM
     R = capn * sun_k
     y1 = 0.0
-    y2 = y1 + size * 0.32 + capn + R * 0.55   # baseline of 'Now', low enough for the sun's top rays
-    x_now = w1 - wn - R * 0.2             # 'Now' sits right, under 'Coast'
+    y2 = y1 + size * 0.2 + capn             # baseline of 'Now', tucked right under the top line
+    x_now = w1 - wn * 0.75                # 'Now' sits under the end of 'Coast'; the sun hangs off the right
     cx = x_now + wn - R * 0.35
     cy = y2 - capn * 0.5 - R * 0.1
     top = min(y1 - cap1 - size * 0.05, cy - R * 1.8)
@@ -164,7 +164,7 @@ def stacked(size=200, now_k=1.25, sun_k=0.95, pad=16, rough=True):
     fl = flecks(ox + x_now - size * 0.15, oy + y2 - capn * 1.15, size * 0.18)
     body = ((ROUGH.format(sc=f"{size * 0.025:.1f}") if rough else "")
             + f'<g{" filter=\"url(#brush)\"" if rough else ""}>'
-            + sun(ox + cx, oy + cy, R, rays=(268, 306, 344, 20)) + fl
+            + sun(ox + cx, oy + cy, R, rays=(310, 345, 20)) + fl
             + f'<path d="{d1}" fill="{BLUE}" {halo(size)}/>'
             + f'<path d="{dn}" fill="{RED}" {halo(n_size)}/></g>')
     return body, W, H

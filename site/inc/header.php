@@ -39,7 +39,7 @@ if (has_stays()) $nav = array_slice($nav, 0, 3, true) + ['stay.php' => 'Stay & B
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-head">
     <div class="wrap site-head__in">
-      <a class="logo" href="index.php"><img src="img/brand/sapphire-coast-now-logo-horizontal.svg" alt="<?= e(SITE_NAME) ?>" width="174" height="58"></a>
+      <a class="logo" href="index.php"><img src="img/brand/sapphire-coast-now-logo-horizontal.svg" alt="<?= e(SITE_NAME) ?>" width="229" height="58"></a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
       <nav id="nav" class="nav" aria-label="Main">
         <?php foreach ($nav as $href => $label): ?>
