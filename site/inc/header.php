@@ -17,6 +17,7 @@ if (has_stays()) $nav = array_slice($nav, 0, 3, true) + ['stay.php' => 'Stay & B
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="google-site-verification" content="CuGV3xEU_KECN3OFlZpcCAo0j-Po-z1xMnc2_7-r_3E">
   <title><?= e($page_title) ?></title>
   <meta name="description" content="<?= e($page_desc) ?>">
 <?php if (SITE_URL): ?>
