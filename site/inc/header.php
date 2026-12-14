@@ -28,8 +28,8 @@ if (has_stays()) $nav = array_slice($nav, 0, 3, true) + ['stay.php' => 'Stay & B
   <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
   <?php endif; ?>
   <meta name="theme-color" content="#034196">
-  <link rel="icon" href="img/brand/sapphire-coast-now-icon.svg" type="image/svg+xml">
-  <link rel="icon" href="img/brand/favicon-32.png" sizes="32x32">
+    <link rel="icon" href="img/brand/favicon-32.png" sizes="32x32">
+  <link rel="icon" href="img/brand/icon-192.png" sizes="192x192">
   <link rel="apple-touch-icon" href="img/brand/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -40,7 +40,7 @@ if (has_stays()) $nav = array_slice($nav, 0, 3, true) + ['stay.php' => 'Stay & B
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-head">
     <div class="wrap site-head__in">
-      <a class="logo" href="index.php"><img src="img/brand/sapphire-coast-now-logo-horizontal.svg" alt="<?= e(SITE_NAME) ?>" width="230" height="58"></a>
+      <a class="logo" href="index.php"><img src="img/brand/sapphire-coast-logo-header.png" alt="<?= e(SITE_NAME) ?>" width="276" height="240"></a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
       <nav id="nav" class="nav" aria-label="Main">
         <?php foreach ($nav as $href => $label): ?>
