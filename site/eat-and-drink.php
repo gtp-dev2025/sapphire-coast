@@ -2,7 +2,7 @@
 require __DIR__ . '/inc/functions.php';
 $active = 'eat-and-drink.php';
 $page_title = 'Eat & Drink · New cafes and restaurants on the Sapphire Coast · ' . SITE_NAME;
-$page_desc = 'New and favourite cafes, restaurants, bars and pubs from Bermagui to Eden, checked every month.';
+$page_desc = 'New and favourite cafes, restaurants, bars and pubs from Bermagui to Eden, checked twice a week.';
 $list = places('eat');
 include __DIR__ . '/inc/header.php';
 ?>
