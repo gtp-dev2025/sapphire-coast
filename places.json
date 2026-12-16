@@ -1,8 +1,8 @@
 {
   "meta": {
-    "data_version": "v1.0",
-    "updated": "2026-12-14",
-    "next_update": "2027-01-01",
+    "data_version": "v1.1",
+    "updated": "2026-12-17",
+    "next_update": "2026-12-21",
     "region": "Sapphire Coast, NSW",
     "areas": [
       "Bermagui",
@@ -18,6 +18,24 @@
     "notes": "One file drives the whole site. Monthly updates replace this file only."
   },
   "changes": [
+    {
+      "date": "2026-12-17",
+      "version": "v1.1",
+      "summary": "New: Cobargo Bank, the old bank building in Cobargo now running as a cafe with home-brewed ales. Summer racing and show season added, from the Tathra Cup on 28 December to the Bega Show in late February. Fig Cafe in Eden corrected: it's a breakfast and lunch cafe, open later on Fridays only.",
+      "added": [
+        "cobargo-bank",
+        "tathra-cup-2026",
+        "pambula-show-2027",
+        "merimbula-cup-2027",
+        "candelo-show-2027",
+        "bega-cup-2027",
+        "bega-show-2027"
+      ],
+      "updated": [
+        "fig-cafe-eden"
+      ],
+      "removed": []
+    },
     {
       "date": "2026-12-14",
       "version": "v1.0",
@@ -82,7 +100,7 @@
       "is_new": true,
       "image": "",
       "source": "https://region.com.au/asian-classics-with-a-coastal-twist-come-to-bermagui-at-onya/922551/",
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-17"
     },
     {
       "id": "metro-merimbula",
@@ -104,7 +122,7 @@
       "is_new": true,
       "image": "",
       "source": "https://region.com.au/metro-merimbula-means-good-gelato-good-food-and-good-times/931534/",
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-17"
     },
     {
       "id": "goodenia-dumplings-eden",
@@ -125,7 +143,7 @@
       "is_new": true,
       "image": "",
       "source": "https://www.opentable.com.au/r/goodenia-dumplings-eden",
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-17"
     },
     {
       "id": "cibo-cafe-bega",
@@ -167,7 +185,28 @@
       "is_new": true,
       "image": "",
       "source": "https://region.com.au/longtime-locals-reopen-bemboka-pub/923590/",
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-17"
+    },
+    {
+      "id": "cobargo-bank",
+      "name": "Cobargo Bank",
+      "kind": "eat",
+      "type": "Cafe",
+      "area": "Cobargo",
+      "address": "2-6 Cobargo-Bermagui Road, Cobargo",
+      "hours": "7.30am to 2.30pm weekdays, 8am to 2pm Saturday, closed Sunday",
+      "blurb": "The century-old bank building on the corner of the highway and the Bermagui road, now a cafe with its own home-brewed ales and garden cabins out the back. Seasonal harvest plates and locally roasted coffee.",
+      "tags": [
+        "coffee",
+        "brunch",
+        "history"
+      ],
+      "opened": "",
+      "added": "2026-12-17",
+      "is_new": true,
+      "image": "",
+      "source": "https://www.visitnsw.com/node/576233",
+      "last_checked": "2026-12-17"
     },
     {
       "id": "tidal-merimbula",
@@ -365,19 +404,19 @@
       "type": "Cafe & bar",
       "area": "Eden",
       "address": "Unit 1, 126-128 Imlay Street, Eden",
-      "hours": "",
-      "blurb": "All-day spot on Eden's main street, from cooked breakfasts through to dinner and drinks.",
+      "hours": "6am to 3pm Monday to Thursday, 6am to 8pm Friday, 8am to 3pm weekends",
+      "blurb": "Small, locally owned licensed cafe on Eden's main street. Breakfast and lunch every day, open into the evening on Fridays, with local wines and beers.",
       "tags": [
         "breakfast",
-        "dinner",
-        "bar"
+        "lunch",
+        "licensed"
       ],
       "opened": "",
       "added": "2026-12-14",
       "is_new": false,
       "image": "",
-      "source": "https://www.localsearch.com.au/find/cafes/coolangubra-nsw",
-      "last_checked": "2026-12-14"
+      "source": "https://www.agfg.com.au/restaurant/fig-cafe-and-bar-111766",
+      "last_checked": "2026-12-17"
     },
     {
       "id": "osteria-da-franco",
@@ -440,7 +479,7 @@
       "is_new": true,
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Green_Cape_Lighthouse_%282026.08%29.jpg/1280px-Green_Cape_Lighthouse_%282026.08%29.jpg",
       "source": "https://www.nationalparks.nsw.gov.au/things-to-do/itineraries/itinerary-light-to-light-walk",
-      "last_checked": "2026-12-14",
+      "last_checked": "2026-12-17",
       "image_position": "center",
       "image_credit": {
         "author": "TNLHK",
@@ -591,6 +630,46 @@
   ],
   "events": [
     {
+      "id": "tathra-cup-2026",
+      "name": "Tathra Cup",
+      "date": "2026-12-28",
+      "end_date": "",
+      "time": "",
+      "venue": "Sapphire Coast Turf Club, 1695 Sapphire Coast Drive, Kalaru",
+      "blurb": "Holiday race day at the Sapphire Coast Turf Club between Tathra and Bega. $20 entry, with reserved seating packages available.",
+      "source": "https://sapphirecoastturfclub.com.au/upcoming-meetings/"
+    },
+    {
+      "id": "pambula-show-2027",
+      "name": "Pambula Show",
+      "date": "2027-01-09",
+      "end_date": "",
+      "time": "",
+      "venue": "Pambula",
+      "blurb": "One-day country show: horse events, woodchopping, the pavilion and tea room, plus a champion whipcracker, miniature Highland cows, dog high jump and duck races. Tickets at the gate.",
+      "source": "https://www.pambulashow.com/"
+    },
+    {
+      "id": "merimbula-cup-2027",
+      "name": "Merimbula Cup",
+      "date": "2027-01-15",
+      "end_date": "",
+      "time": "",
+      "venue": "Sapphire Coast Turf Club, 1695 Sapphire Coast Drive, Kalaru",
+      "blurb": "Friday race meeting at the Sapphire Coast Turf Club, one of the big summer days on the local racing calendar.",
+      "source": "https://sapphirecoastturfclub.com.au/upcoming-meetings/"
+    },
+    {
+      "id": "candelo-show-2027",
+      "name": "Candelo Show",
+      "date": "2027-01-17",
+      "end_date": "",
+      "time": "Gates open 7am",
+      "venue": "Candelo Showground",
+      "blurb": "Village show with dairy and beef cattle, goats and poultry, show jumping, woodchop and dog jumping, an animal nursery and a $10 unlimited kids' pass.",
+      "source": "https://candeloshow.org.au/"
+    },
+    {
       "id": "nethercote-market-jan-2027",
       "name": "Nethercote Produce Market",
       "date": "2027-01-23",
@@ -601,6 +680,16 @@
       "source": "https://www.visitnsw.com/destinations/south-coast/merimbula-and-sapphire-coast/events"
     },
     {
+      "id": "bega-cup-2027",
+      "name": "Bega Cup Carnival",
+      "date": "2027-01-30",
+      "end_date": "2027-01-31",
+      "time": "",
+      "venue": "Sapphire Coast Turf Club, 1695 Sapphire Coast Drive, Kalaru",
+      "blurb": "The turf club's biggest meeting of the year: two days of racing, with the Bega Cup itself on the Sunday.",
+      "source": "https://www.visitnsw.com/destinations/south-coast/merimbula-and-sapphire-coast/tathra/events/bega-cup-carnival"
+    },
+    {
       "id": "cobargo-show-2027",
       "name": "Cobargo Show",
       "date": "2027-02-12",
@@ -609,6 +698,16 @@
       "venue": "Cobargo Showground",
       "blurb": "Three days of country show: dairy and beef cattle, poultry, horse events, rodeo and campdraft, woodchop, the pavilion and the ride-on mower race.",
       "source": "https://www.visitnsw.com/jp/destinations/south-coast/merimbula-and-sapphire-coast/cobargo/events/cobargo-ap-h-society-annual-show"
+    },
+    {
+      "id": "bega-show-2027",
+      "name": "Bega Show",
+      "date": "2027-02-26",
+      "end_date": "2027-02-28",
+      "time": "",
+      "venue": "Bega Showground, 40 Upper Street, Bega",
+      "blurb": "The 151st Bega Show. Pavilions of local produce, art and craft, FMX, horse and dog jumping and woodchop in the main arena, sideshow rides, and the demolition derby to finish.",
+      "source": "https://www.visitnsw.com/destinations/south-coast/merimbula-and-sapphire-coast/bega/events/bega-show"
     },
     {
       "id": "cobargo-folk-festival-2027",
